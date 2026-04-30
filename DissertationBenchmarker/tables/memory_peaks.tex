@@ -1,0 +1,40 @@
+% Peak memory per algorithm. Paste into dissertation.
+% Values in kilobytes from tracemalloc; max across operations per platform.
+
+\begin{table}[htbp]
+\centering
+\caption{Peak memory usage during KEM operations (KB).}
+\label{tab:memory_kem}
+\begin{tabular}{lrrrr}
+\toprule
+ & Desktop & Pi 4 & Pi Zero 2 W & Overall max \\
+\midrule
+X25519 & 0.09 & 0.09 & 0.06 & 0.09 \\
+ECDH P-256 & 0.27 & 0.27 & 0.21 & 0.27 \\
+RSA-2048 & 0.67 & 0.70 & 0.50 & 0.70 \\
+ML-KEM-512 & 4.51 & 4.52 & 3.92 & 4.52 \\
+ML-KEM-768 & 6.01 & 6.02 & 5.42 & 6.02 \\
+ML-KEM-1024 & 7.51 & 7.52 & 6.92 & 7.52 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Peak memory usage during signature operations (KB).}
+\label{tab:memory_sig}
+\begin{tabular}{lrrrr}
+\toprule
+ & Desktop & Pi 4 & Pi Zero 2 W & Overall max \\
+\midrule
+Ed25519 & 0.09 & 0.09 & 0.08 & 0.09 \\
+ECDSA P-256 & 0.36 & 0.37 & 0.24 & 0.37 \\
+RSA-2048 & 0.67 & 0.70 & 0.50 & 0.70 \\
+ML-DSA-44 & 9.11 & 9.12 & 8.33 & 9.12 \\
+ML-DSA-65 & 12.28 & 12.29 & 11.50 & 12.29 \\
+ML-DSA-87 & 15.70 & 15.71 & 14.92 & 15.71 \\
+SLH-DSA-128s & 17.26 & 17.27 & 16.50 & 17.27 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

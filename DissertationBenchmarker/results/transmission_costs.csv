@@ -1,0 +1,13 @@
+algorithm,type,category,public_key_bytes,ciphertext_bytes,signature_bytes,total_transmission_bytes
+X25519,classical,kem,32.0,32.0,,64.0
+ECDH-P256,classical,kem,65.0,65.0,,130.0
+RSA-2048,classical,kem,294.0,256.0,,550.0
+ML-KEM-512,pqc,kem,800.0,768.0,,1568.0
+ML-KEM-768,pqc,kem,1184.0,1088.0,,2272.0
+ML-KEM-1024,pqc,kem,1568.0,1568.0,,3136.0
+Ed25519,classical,signature,32.0,,64.0,96.0
+ECDSA-P256,classical,signature,65.0,,71.0,136.0
+ML-DSA-44,pqc,signature,1312.0,,2420.0,3732.0
+ML-DSA-65,pqc,signature,1952.0,,3309.0,5261.0
+ML-DSA-87,pqc,signature,2592.0,,4627.0,7219.0
+SLH-DSA-PURE-SHAKE-128s,pqc,signature,32.0,,7856.0,7888.0
